@@ -1,0 +1,2 @@
+streamlit,pandas,numpy,nltk,transformers,sentence-transformers,yake,wordcloud,matplotlib,scikit-learn,
+tqdm,python-dotenv
